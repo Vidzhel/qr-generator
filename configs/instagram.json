@@ -1,0 +1,21 @@
+{
+  "size": 400,
+  "errorCorrection": "H",
+  "background": "#ffffff",
+  "foreground": {
+    "type": "linear",
+    "rotation": 45,
+    "colorStops": [
+      { "offset": 0, "color": "#f09433" },
+      { "offset": 0.25, "color": "#e6683c" },
+      { "offset": 0.5, "color": "#dc2743" },
+      { "offset": 0.75, "color": "#cc2366" },
+      { "offset": 1, "color": "#bc1888" }
+    ]
+  },
+  "dotStyle": "classy-rounded",
+  "logo": {
+    "builtin": "instagram",
+    "size": 0.3
+  }
+}

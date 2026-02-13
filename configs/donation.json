@@ -1,0 +1,18 @@
+{
+  "size": 400,
+  "errorCorrection": "H",
+  "background": "#ffffff",
+  "foreground": {
+    "type": "linear",
+    "rotation": 45,
+    "colorStops": [
+      { "offset": 0, "color": "#ff6b6b" },
+      { "offset": 1, "color": "#c0392b" }
+    ]
+  },
+  "dotStyle": "classy-rounded",
+  "logo": {
+    "builtin": "donation",
+    "size": 0.35
+  }
+}

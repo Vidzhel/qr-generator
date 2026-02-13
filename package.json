@@ -1,0 +1,23 @@
+{
+  "name": "qr-code-generator-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for generating styled QR codes with customizable colors, gradients, and logos",
+  "main": "src/generator.js",
+  "bin": {
+    "qr-gen": "./bin/qr-gen.js"
+  },
+  "scripts": {
+    "test": "node bin/qr-gen.js --help"
+  },
+  "keywords": [
+    "qr-code",
+    "cli",
+    "generator",
+    "styled"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@loskir/styled-qr-code-node": "^1.0.0",
+    "commander": "^12.0.0"
+  }
+}

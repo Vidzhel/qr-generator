@@ -1,0 +1,7 @@
+{
+  "size": 300,
+  "errorCorrection": "Q",
+  "background": "transparent",
+  "foreground": "#000000",
+  "dotStyle": "rounded"
+}

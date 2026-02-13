@@ -1,0 +1,11 @@
+{
+  "size": 400,
+  "errorCorrection": "H",
+  "background": "#ffffff",
+  "foreground": "#ff0000",
+  "dotStyle": "rounded",
+  "logo": {
+    "builtin": "youtube",
+    "size": 0.3
+  }
+}
